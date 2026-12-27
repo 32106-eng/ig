@@ -9,6 +9,6 @@ jobs:
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: '17' }
       - name: Build APK
-        run: unzip -q IG-Custom-Complete.zip && cd IG-Custom && bash gradlew assembleDebug
+        run: unzip -q IG-Custom-Instagram.zip && cd IG-Custom && bash gradlew testDebugUnitTest assembleDebug
       - uses: actions/upload-artifact@v4
         with: { name: IG-Custom-debug, path: 'IG-Custom/app/build/outputs/apk/debug/*.apk', if-no-files-found: error }
